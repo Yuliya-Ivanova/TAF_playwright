@@ -12,7 +12,7 @@ export class ResourcesPage {
     constructor(private page: Page) {
         this.searchInput = new Input(this.page.locator('#resources-input'));
         this.mainHeader = new Label(this.page.getByRole('heading', { name: 'All our resources in one place' }));
-        this.contactUsButton = new Button(this.page.getByRole('button', { name: 'Contact Us' }));
+        this.contactUsButton = new Button(this.page.getByRole('link', { name: 'Contact Us' }));
     }
 
     async navigate() {

@@ -9,6 +9,7 @@ export class Input extends Component {
 
     async fill(value: string) {
         await this.locator.fill(value);
+        await this.expectValue(value)
     }
 
     async clear() {

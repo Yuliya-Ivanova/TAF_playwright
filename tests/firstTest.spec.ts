@@ -26,11 +26,13 @@ test('Search resources with search bar and validate relevant results', async ({ 
 });
 
 
-test('Contact us page - example test?', async ({ resourcesPage }) => {
+test('Contact us page - fill in form', async ({ resourcesPage, page }) => {
     await resourcesPage.clickContactUsButton();
 
     //TODO: create smth like PageManager?
-    const contactUsPage = new ContactUsPage()
+    const contactUsPage = new ContactUsPage(page)
+    await contactUsPage.fillFirstName('TestName');
+    //todo
 
 
 
